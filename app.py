@@ -168,7 +168,10 @@ def delete_student(id):
         return jsonify({"error": "Database error"}), 500
 
 # Start application
+
+create_table()
+
 if __name__ == "__main__":
-    create_table()
     app.run(debug=False)
+    
       
